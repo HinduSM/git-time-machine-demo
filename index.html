@@ -7,7 +7,7 @@
 <body>
   <h1>Hello, I am a Developer!</h1>
   <p>Status: Everything is working smoothly.
-   
+   <h1>oops</h1>
   </p>
 </body>
 </html>
@@ -19,16 +19,39 @@
 
 
 
-<!-- git status
+<!-- git restore 
+ delete p and add <h1>OOPS I BROKE THE PAGE</h1>
+git status
 git restore index.html
 
+Unstaging
+change bg color
 git add style.css
 git restore --staged style.css
  git restore style.css
  
-  git add index.html
+git reset already commited
+add a new line under <p>: <button>Contact Me</button>
+
+git add index.html
 git commit -m "wip button"
 git log --oneline
 
+terrible commit message, I haven't pushed yet, I can rewind
+
 git reset --soft HEAD~1
 git status
+
+git commit -m "Add Contact Me button to homepage"
+git push
+
+git revert changes to me made after push
+change bg and text color
+
+git add style.css
+git commit -m "Update theme colors"
+git push
+
+git revert HEAD --no-edit
+git log --oneline
+git push
